@@ -18,7 +18,7 @@ Sinh viên chạy agent và nhập 5 kịch bản sau, chụp/copy kết quả:
 **Kỳ vọng:** Gọi `search_programs("Công nghệ thông tin")`, liệt kê thông tin ngành.
 
 **Evidence:**  
-![Test 2](test_results\Test_2.png)
+![Test 2](test_results/Test_2.png)
 
 ---
 
